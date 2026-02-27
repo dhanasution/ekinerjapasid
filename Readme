@@ -1,0 +1,29 @@
+DevEkin/
+ ├─ ekinerja/
+     ├─ .github/
+     ├─ .mvn/
+     ├─ backend/
+     │	 ├─ node_modules/
+     │ 	 ├─ .env
+     │ 	 ├─ db.js
+     │ 	 └─ server.js
+     ├─ frontend2/
+     │	 ├─ .github/
+     │	 ├─ node_modules/
+     │	 ├─ src/
+     │	 │	 ├─ api/
+     │	 │	 ├─ assets/
+     │	 │	 ├─ components/     
+     │	 │	 ├─ context/
+     │	 │	 ├─ data/     
+     │	 │		 ├─ hooks/
+     │	 │   	 ├─ layout/     
+     │	 │ 		 ├─ menu-items/
+     │	 │  	 ├─ pages/     
+     │	 │ 		 ├─ routes/
+     │	 │ 		 ├─ sections/     
+     │	 │		 ├─ themes/
+     │	 │		 └─ utils/
+     │ 	 │ .env
+     │ 	 │  db.js
+     │ 	 └─ server.js

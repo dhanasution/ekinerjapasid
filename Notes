@@ -1,0 +1,35 @@
+Notes
+
+Install Frontend
+npx create-react-app e-kinerja-frontend
+cd e-kinerja-frontend
+npm start
+
+
+Install MUI
+npm install @mui/material @emotion/react @emotion/styled
+npm install @mui/icons-material
+axios
+
+ekinerja/
+├─ src/
+│  ├─ assets/
+│  │  └─ logo.png
+│  ├─ components/
+│  │  └─ Login.jsx
+│  ├─ pages/
+│  │  └─ LoginPage.jsx
+│  ├─ services/
+│  │  └─ authService.js
+│  ├─ App.jsx
+│  ├─ main.jsx
+│  └─ index.css
+
+
+DEVEkinpsp
+
+Local
+-------------------------------
+PostgreSQL
+PORT        : 5432
+superuser   : 12345
